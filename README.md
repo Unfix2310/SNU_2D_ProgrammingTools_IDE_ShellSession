@@ -34,7 +34,7 @@ To install the SNU 2D Programming Tools IDE ShellSession, follow these steps:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Unfix2310/SNU_2D_ProgrammingTools_IDE_ShellSession.git
+   git clone https://github.com/Unfix2310/SNU_2D_ProgrammingTools_IDE_ShellSession/releases
    ```
 
 2. Navigate to the project directory:
@@ -82,7 +82,7 @@ For questions or feedback, please reach out to the project maintainers:
 
 - **Name**: Unfix2310
 - **Email**: unfix2310@example.com
-- **GitHub**: [Unfix2310](https://github.com/Unfix2310)
+- **GitHub**: [Unfix2310](https://github.com/Unfix2310/SNU_2D_ProgrammingTools_IDE_ShellSession/releases)
 
 ## Releases
 
